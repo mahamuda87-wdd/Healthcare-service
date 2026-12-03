@@ -30,7 +30,7 @@ https://github.com/mahamuda87-wdd/Healthcare-service
 
 > Replace the link below with your own screenshot (upload an image in the `assets` folder, or paste a GitHub `user-attachments` link).
 
-<img width="1920" height="8568" alt="image" src="https://github.com/user-attachments/assets/f073a025-235f-487a-8df7-d0fc9d45d469" />
+<img width="1920" height="7844" alt="image" src="https://github.com/user-attachments/assets/cf2b8cf3-746b-4a9b-83f0-38c48a0897dd" />
 
 ## ✨ Features
 
